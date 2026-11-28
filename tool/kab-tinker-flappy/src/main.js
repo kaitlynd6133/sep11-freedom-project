@@ -32,5 +32,18 @@ scene("game", () => {
             go("lose", score)
         }
     })
+    // jump
+	onKeyPress("space", () => {
+		bean.jump(JUMP_FORCE)
+		play("wooosh")
+	})
+
+	onGamepadButtonPress("south", () => {
+		bean.jump(JUMP_FORCE)
+		play("wooosh")
+	})
+
 })
+
+
 go("game")
