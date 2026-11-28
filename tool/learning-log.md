@@ -53,6 +53,21 @@
     * Next steps
         * look at the next chunk of the flappy code and learn more about the functions of each code
         * Maybe watch another video 
+### 11/28/26
+* I went on the [Kaboom](https://kaboomjs.com/play?example=add) website 
+* I went on the flappy section and skimmed through the next chunk of code that I didn't look at last time
+* I learned how to make the bean sprite jump whenever I press the space key
+    * `onKeyPress("space", ...)` detects when a player presses the spacebar
+    * `() => {}`  Contains the actions that happen when space is pressed.
+    * `bean.jump(JUMP_FORCE)` makes the bean jump with jump strength
+* I use my knowledge on these code and tinkered with it on my IDE
+* Challenges
+    * I was really confused on what each code does by just looking at it -> I deleted the code and see what changes to know the function of the code
+* Next Steps
+    * Look at the next chunk of code for flappy birds 
+    * Maybe watch a video 
+    * Learn more about kaboom codes and its functions
+    * Try to add the woosh sound whenever the bean jumps
 
 
 <!-- 
