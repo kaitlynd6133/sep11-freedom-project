@@ -42,8 +42,28 @@ scene("game", () => {
 		bean.jump(JUMP_FORCE)
 		play("wooosh")
 	})
+	// mobile
+	onClick(() => {
+		bean.jump(JUMP_FORCE)
+		play("wooosh")
+	})
+	function spawnPipe() {
+    }
+    	// calculate pipe positions
+		const h1 = rand(PIPE_MIN, height() - PIPE_MIN - PIPE_OPEN)
+		const h2 = height() - h1 - PIPE_OPEN
 
-})
+		add([
+			pos(width(), 0),
+			rect(64, h1),
+			color(0, 127, 255),
+			outline(4),
+			area(),
+			move(LEFT, SPEED),
+			offscreen({ destroy: true }),
+        ])
+    })
+
 
 
 go("game")
