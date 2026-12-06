@@ -68,6 +68,21 @@
     * Maybe watch a video 
     * Learn more about kaboom codes and its functions
     * Try to add the woosh sound whenever the bean jumps
+### 11/30/26
+*  I went on the [Kaboom](https://kaboomjs.com/play?example=add) website 
+ * I went on the flappy section and skimmed through the next chunk of code that I didn't look at last time
+* I learned how to add a pipe that the bean needs to dodge
+    * `h1` randomy inputs the height of the pipe
+    * `rand()` picks a ramdom number
+    * `PIPE_MIN` is the minimum pipe of the hieght
+    * `PIPE_OPEN` is the space between two pipes
+* I changed some of the numbers and see what the difference is 
+* Challenges
+    * Still could not figure out how to add the woosh sound
+* Next steps
+    * Look at the next chunk of code
+    * Watch a video on how to add sounds in kaboom to figure out how to add the woosh sound
+    * Learn more about kaboom codes for my game
 
 
 <!-- 
