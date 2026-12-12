@@ -83,7 +83,23 @@
     * Look at the next chunk of code
     * Watch a video on how to add sounds in kaboom to figure out how to add the woosh sound
     * Learn more about kaboom codes for my game
-
+### 12/12/26
+### 11/28/26
+* I went on the [Kaboom](https://kaboomjs.com/play?example=add) website 
+* I added more pipes in my tinkering IDE
+* I went on the flappy section and skimmed through the next chunk of code that I didn't look at last time
+* I learned about the collision code
+    * `.onCollide` detects when the object hits the pipe
+    * `() =>` runs the code inside when the collision happens
+    * `First })` closes the collision function
+    * `Second })` closes the game scene
+* Challenges
+    * I would keep on getting errors because I would miss putting in a bracket or put an extra one
+    * Everything was confusing so it took along time to figure what the code does
+    * The pipes would keep on dissapearing
+* Next steps
+    * look at the next chnk of code
+    * Learn more about kaboom codes for my game
 
 <!-- 
 * Links you used today (websites, videos, etc)
