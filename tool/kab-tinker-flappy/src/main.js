@@ -48,7 +48,7 @@ scene("game", () => {
 		play("wooosh")
 	})
 	function spawnPipe() {
-    }
+    
     	// calculate pipe positions
 		const h1 = rand(PIPE_MIN, height() - PIPE_MIN - PIPE_OPEN)
 		const h2 = height() - h1 - PIPE_OPEN
@@ -61,9 +61,35 @@ scene("game", () => {
 			area(),
 			move(LEFT, SPEED),
 			offscreen({ destroy: true }),
-        ])
-    })
+			"pipe",
 
+        ])
+
+		add([
+			pos(width(), h1 + PIPE_OPEN),
+			rect(64, h2),
+			color(0, 127, 255),
+			outline(4),
+			area(),
+			move(LEFT, SPEED),
+			offscreen({ destroy: true }),
+			// give it tags to easier define behaviors see below
+			"pipe",
+			// raw obj just assigns every field to the game obj
+			{ passed: false },
+		])
+	}
+	loop(1.5, () => {
+    spawnPipe()
+})
+
+	// callback when bean onCollide with objects with tag "pipe"
+	bean.onCollide("pipe", () => {
+		go("lose", score)
+		play("hit")
+		addKaboom(bean.pos)
+	})
+})
 
 
 go("game")
