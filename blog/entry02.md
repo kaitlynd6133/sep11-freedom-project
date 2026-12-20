@@ -25,11 +25,16 @@ For this part of the code I learned about how to app beam pipesa: `h1` randomy i
 	})
 ```
 For this part of the code I learned about collisions:  `.onCollide` detects when the object hits the pipe, `() =>` runs the code inside when the collision happens, `First })` closes the collision function, and `Second })` closes the game scene
-
+### FP Goal 
+Over the winter break I will try to watch one or two videos on how to add sounds in my game because I am currently struggling with that. 
 ## Engineering Design Process
 Currently I am still analyzing and tinkering with the flappy bird code that kaboom has and I am almost done with looking at everything. The next thing that I'll probably be working with is learning how to includes sounds in the game and I will also try to watch more videos about Kaboom. I am also thinking about using my current knowledge of all the codes that I learned to make a mini simple game. 
 ## Skills
-
+Skills that I gained is problem decomposition and debugging
+### Problem decomposition
+When I was looking at the flappy bird codes, I was really confused on what any of the code does as well as what they meant and there was too much information in there. So instead of looking and processing everything at once, I break each sections into chunks and figure the pieces of codes each week so things dont get overwelming. While doing that I would test every code by changing things up to see how it would affect the function of the game
+### Debugging
+When tinkering with the flappy bird code, there would be many errors when I try putting the code into my IDE to experiement with it. So after that I would skim through my code to check for missing brackets, spelling mistakes, or other errors in the order of my code. This helped me understand how to indentify and fix mistakes in my code
 
 
 [Previous](entry01.md) | [Next](entry03.md)
