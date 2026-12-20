@@ -26,6 +26,12 @@ For this part of the code I learned about how to app beam pipesa: `h1` randomy i
 ```
 For this part of the code I learned about collisions:  `.onCollide` detects when the object hits the pipe, `() =>` runs the code inside when the collision happens, `First })` closes the collision function, and `Second })` closes the game scene
 
+## Engineering Design Process
+Currently I am still analyzing and tinkering with the flappy bird code that kaboom has and I am almost done with looking at everything. The next thing that I'll probably be working with is learning how to includes sounds in the game and I will also try to watch more videos about Kaboom. I am also thinking about using my current knowledge of all the codes that I learned to make a mini simple game. 
+## Skills
+
+
+
 [Previous](entry01.md) | [Next](entry03.md)
 
 [Home](../README.md)
