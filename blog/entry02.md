@@ -1,7 +1,7 @@
 # Entry 2
 ##### 12/20/26
 ## Content
-For this project we continued with tinkering on our tool and learning about the codes and its functions in [kaboom](https://kaboomjs.com/). So far I had been focusing on the flappy bird section of the kaboom website. Each week, I've been looking at small chunks of code and analyzing what each part of the code does. I experiement with the code by copying it to my IDE and changing certain parts of the code to see how it affects the game. While i'm doing that, I take down notes on my learning log to remember and keep track of everything like the codes and its functions. 
+For this project we continued with tinkering on our tool and learning about the codes and its functions in [kaboom](https://kaboomjs.com/). So far I had been focusing on the [ flappy bird section](https://kaboomjs.com/play?example=add) of the kaboom website. Each week, I've been looking at small chunks of code and analyzing what each part of the code does. I experiement with the code by copying it to my IDE and changing certain parts of the code to see how it affects the game. While i'm doing that, I take down notes on my learning log to remember and keep track of everything like the codes and its functions. 
 ### Flappy Bird
 So here are some example of the code that I currently have in my IDE that Ive experiemented with and learned so far. 
 ```js
